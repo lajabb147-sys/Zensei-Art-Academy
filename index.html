@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zensei Art Academy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <header>
+    <div class="settings-btn-container">
+        <button class="settings-btn" id="btnSettings">⚙️</button>
+        <div class="settings-menu" id="settingsMenu">
+            <ul>
+                <li class="menu-label">Visual</li>
+                <li id="themeToggle" style="cursor: pointer;">🌙 Modo Oscuro / ☀️ Modo Claro</li>
+                <hr>
+                <li><a href="login.html">🔑 Iniciar Sesión</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="header-center">
+        <p class="welcome-text">BIENVENIDOS A</p>
+        <h1 class="brand-title">Zensei Art Academy</h1>
+        <p class="subtitle">Eleva tu talento al nivel profesional. Toca un curso para ver su especialización.</p>
+    </div>
+</header>
+
+    <main>
+        <h2 class="section-title"><span>👨‍🎨</span> Estilos de Dibujo / Especializaciones</h2>
+        
+        <div class="card-grid">
+            <div class="card">
+                <div class="card-top">
+                    <span class="price-badge">$25.00</span>
+                    <img src="luna.jpeg" alt="Curso Lineart Minimalista" class="card-img">
+                </div>
+                <div class="card-body">
+                    <h3>Lineart Minimalista</h3>
+                    <p>El arte de la simplicidad. Explora cómo la línea pura puede transmitir emociones profundas y crear composiciones modernas de alto impacto visual.</p>
+                    <button class="btn-comprar">COMPRAR</button>
+                </div>
+            </div>
+
+            <div class="card active">
+                <div class="card-top">
+                    <span class="price-badge">$49.99</span>
+                    <img src="shelby.jpeg" alt="Curso Realismo" class="card-img">
+                </div>
+                <div class="card-body">
+                    <h3>Realismo e Hiperrealismo</h3>
+                    <p>Domina la luz, la sombra y el detalle. Aprende técnicas de dibujo de alta precisión para capturar la realidad con un nivel de realismo asombroso.</p>
+                    <button class="btn-comprar">COMPRAR</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-top">
+                    <span class="price-badge">$39.99</span>
+                    <img src="itachi.jpeg" alt="Curso Manga Profesional" class="card-img">
+                </div>
+                <div class="card-body">
+                    <h3>Manga y Anime Profesional</h3>
+                    <p>Del boceto a la página publicada. Aprende anatomía, narrativa visual y el estilo estético que define al manga y anime profesional actual.</p>
+                    <button class="btn-comprar">COMPRAR</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-top">
+                    <span class="price-badge">$29.99</span>
+                    <img src="caricaturas.jpeg" alt="Curso Cartoon" class="card-img">
+                </div>
+                <div class="card-body">
+                    <h3>Cartoon y Animación Tradicional</h3>
+                    <p>Que tus personajes cobren vida! Domina los principios de la animación tradicional, el 'squash and stretch' y la expresividad del estilo cartoon.</p>
+                    <button class="btn-comprar">COMPRAR</button>
+                </div>
+            </div>
+        </div>  
+
+        <div class="bottom-banner">
+            <h2>Tu viaje apenas comienza</h2>
+            <p>El artista que te espera al final del camino es capaz de dominar cualquier lienzo. <span class="highlight">Tu estilo único te está esperando.</span></p>
+        </div>
+    </main>
+
+    <footer>
+        <p>Zensei Art Academy</p>
+        <p class="footer-text">© 2026 Zensei Art Academy. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <!-- Modal de Pago -->
+<div id="paymentModal" class="payment-modal">
+    <div class="modal-content">
+        <h2>Selecciona tu método de pago</h2>
+        <div class="payment-options">
+            <div class="pay-option" onclick="selectPayment(this)">🏦 BAC/LAFISE</div>
+            <div class="pay-option active" onclick="selectPayment(this)">🌍 Western Union</div>
+            <div class="pay-option" onclick="selectPayment(this)">💳 PayPal</div>
+        </div>
+        <div class="modal-actions">
+            <button class="btn-cancel" onclick="closeModal()">Cancelar</button>
+            <button class="btn-confirm-buy" onclick="confirmPurchase()">Comprar Ahora</button>
+        </div>
+    </div>
+</div>
+
+<!-- Notificación -->
+<div id="successNotification" class="success-notification">¡Pago listo!</div>
+
+</body>
+</html>

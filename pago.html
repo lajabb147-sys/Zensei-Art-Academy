@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Zensei Art Academy - Pago</title>
+    <style>
+        body {
+            background-color: #0d1117;
+            color: white;
+            font-family: sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        h1 { margin-bottom: 50px; }
+
+        .contenedor-metodos {
+            display: flex;
+            gap: 40px; 
+            margin-bottom: 60px;
+        }
+
+        .metodo {
+            width: 200px;
+            height: 150px;
+            border: 2px solid #5d3fd3;
+            border-radius: 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        /* Efecto al pasar la flechita */
+        .metodo:hover {
+            border-color: #00f2ff;
+            box-shadow: 0 0 15px #00f2ff;
+        }
+
+        /* Efecto al estar seleccionado */
+        .metodo.activo {
+            border-color: #00f2ff;
+            box-shadow: 0 0 15px #00f2ff;
+        }
+
+        .btn-cancelar {
+            padding: 10px 40px;
+            background: transparent;
+            color: white;
+            border: 1px solid #5d3fd3;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-bottom: 20px;
+        }
+
+        .btn-comprar {
+            padding: 15px 40px;
+            background-color: #00f2ff;
+            color: #0d1117;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Selecciona tu método de pago</h1>
+
+    <div class="contenedor-metodos">
+        <div class="metodo">
+            <span>🏦</span>
+            <p>Bancos</p>
+        </div>
+        <div class="metodo">
+            <span>🌎</span>
+            <p>Western Union</p>
+        </div>
+        <div class="metodo">
+            <span>💳</span>
+            <p>PayPal</p>
+        </div>
+    </div>
+
+    <button class="btn-cancelar" onclick="history.back()">Cancelar</button>
+    <button class="btn-comprar">Comprar Ahora</button>
+
+    <!-- Notificación temporal -->
+    <div id="notificacion" style="display:none; position:fixed; top:20px; left:50%; transform:translateX(-50%); background:#00f2ff; color:#0d1117; padding:20px; border-radius:10px; font-weight:bold; z-index:1000;">
+        ¡Pago exitoso!
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

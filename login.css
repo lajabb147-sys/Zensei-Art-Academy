@@ -1,0 +1,29 @@
+body { margin: 0; padding: 0; font-family: 'Poppins', sans-serif; }
+
+.login-page {
+    background-color: #0f111a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.auth-wrapper {
+    background-color: #1a1c29;
+    padding: 40px;
+    border-radius: 20px;
+    width: 350px;
+    border: 1px solid #2a2d3e;
+    text-align: center;
+    color: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.login-logo { font-family: 'Dancing Script', cursive; font-size: 3rem; margin-bottom: 5px; color: white; }
+.login-subtitle { color: #e0aaff; margin-bottom: 25px; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; }
+.auth-label { display: block; text-align: left; margin-bottom: 5px; color: #a0a5b5; font-size: 14px; }
+.auth-input { width: 100%; padding: 12px; margin-bottom: 15px; border-radius: 10px; border: none; background: #eef2ff; color: #333; box-sizing: border-box; }
+.auth-btn { width: 100%; padding: 15px; border-radius: 10px; border: none; background: #00e5a0; font-weight: bold; cursor: pointer; color: black; transition: 0.3s; }
+.auth-btn:hover { background: #00c48a; }
+.auth-options { display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 20px; color: #8b92a5; }
+.auth-footer { margin-top: 20px; font-size: 13px; color: #8b92a5; }

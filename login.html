@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zensei Art - Login</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body class="login-page">
+    <div class="auth-wrapper">
+        <h1 class="login-logo">Zensei Art</h1>
+        <p class="login-subtitle">INICIAR SESIÓN</p>
+
+        <form id="authForm">
+            <label class="auth-label">Usuario o Correo Electrónico</label>
+            <input type="text" id="email" class="auth-input" required>
+            
+            <label class="auth-label">Contraseña</label>
+            <input type="password" id="password" class="auth-input" required>
+            
+            <div class="auth-options">
+                <label><input type="checkbox"> Recordarme</label>
+                <a href="#">¿Olvidaste tu contraseña?</a>
+            </div>
+            
+            <button type="submit" id="mainBtn" class="auth-btn">Entrar</button>
+        </form>
+
+        <p class="auth-footer">¿No tienes una cuenta? <span id="toggleMode" style="cursor:pointer; color:#00e5a0;">Regístrate aquí</span></p>
+        <div id="errorMsg" style="color: #ff4d4d; margin-top: 15px;"></div>
+    </div>
+    <script src="auth.js"></script>
+</body>
+</html>
